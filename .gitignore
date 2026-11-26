@@ -1,0 +1,7 @@
+# Never commit packet captures or lab archives
+*.pcap
+*.pcapng
+*.cap
+*.zip
+*.7z
+temp_extract_dir/
